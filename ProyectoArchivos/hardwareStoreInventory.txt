@@ -1,0 +1,2 @@
+Nails,Steel Nails,90.0,10
+Hammer,Stanly Hammer,250.0,10
